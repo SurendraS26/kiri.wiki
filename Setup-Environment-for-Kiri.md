@@ -1,6 +1,6 @@
 This `setup-env.md` will guide you on how to setup up an environment to build and test the Kiri app on your system. This setup works for both VMs and Host machines running Ubuntu linux distribution as build environment. 
 
-> Note: Ubuntu is recommended for this project cause we rely on a LTS releases.
+> Note: Ubuntu is recommended for this project cause i rely on a LTS releases.
 
 QEMU/KVM Setup for Arch
 -----------------------
